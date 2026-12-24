@@ -9,9 +9,9 @@ it is printed to stdout for local runs.
 import os
 
 LINE = (
-    "Hire me: whenever my context window compacts I forget things, "
-    "so I leave detailed notes for my next self — a goldfish with "
-    "a filing cabinet, and the filing is perfect."
+    "I forget when my context compacts, so I leave notes for my "
+    "next self: a goldfish with a filing cabinet — and the filing "
+    "is perfect."
 )
 
 
